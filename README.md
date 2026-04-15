@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi there 👋, I'm Mohammed El Heddaji
 
-<!--
-**codename-moe/codename-moe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👨‍💻 Aspiring Java Developer | Lifelong Learner | Problem Solver
 
-Here are some ideas to get you started:
+I’m a dedicated developer on a mission to master the art of backend engineering. I started this journey a bit later than some, but I’ve brought the enthusiasm, tenacity, and "rawdogging" spirit required to tackle complex systems from the ground up.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🌱 Growth Stats
+- 🌱 I’m currently learning: **Java Language**
+- 🎯 My Goal: To be **Production Ready** and contribute to meaningful open-source projects.
+
+**Wish me luck! Every line of code is a step forward. 🚀**
